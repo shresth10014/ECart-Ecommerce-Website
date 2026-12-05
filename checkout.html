@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShopEase - Checkout</title>
+
+    <link rel="stylesheet" href="checkout.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+
+        <div class="logo">
+            ShopEase
+        </div>
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+
+            <li>
+                <a href="products.html">Products</a>
+            </li>
+
+            <li>
+                <a href="cart.html">🛒 Cart</a>
+            </li>
+
+            <li>
+                <a href="#" class="active">Checkout</a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+
+    <!-- Checkout Header -->
+    <section class="checkout-header">
+
+        <h1>Checkout 🛒</h1>
+
+        <p>
+            Complete your details to place your order.
+        </p>
+
+    </section>
+
+
+    <!-- Checkout Section -->
+    <section class="checkout-section">
+
+        <div class="checkout-container">
+
+            <!-- Customer Details -->
+            <div class="customer-details">
+
+                <h2>Delivery Details</h2>
+
+                <form id="checkoutForm">
+
+                    <label>
+                        Full Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Enter your full name"
+                        required
+                    >
+
+
+                    <label>
+                        Mobile Number
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="mobile"
+                        placeholder="Enter mobile number"
+                        required
+                    >
+
+
+                    <label>
+                        Address
+                    </label>
+
+                    <textarea
+                        id="address"
+                        placeholder="Enter your complete address"
+                        required
+                    ></textarea>
+
+
+                    <label>
+                        City
+                    </label>
+
+                    <input
+                        type="text"
+                        id="city"
+                        placeholder="Enter city"
+                        required
+                    >
+
+
+                    <label>
+                        Pincode
+                    </label>
+
+                    <input
+                        type="text"
+                        id="pincode"
+                        placeholder="Enter pincode"
+                        required
+                    >
+
+
+                    <h2>Payment Method</h2>
+
+                    <div class="payment-options">
+
+                        <label>
+                            <input
+                                type="radio"
+                                name="payment"
+                                value="Cash on Delivery"
+                                checked
+                            >
+
+                            Cash on Delivery
+                        </label>
+
+
+                        <label>
+                            <input
+                                type="radio"
+                                name="payment"
+                                value="UPI"
+                            >
+
+                            UPI
+                        </label>
+
+
+                        <label>
+                            <input
+                                type="radio"
+                                name="payment"
+                                value="Card"
+                            >
+
+                            Credit / Debit Card
+                        </label>
+
+                    </div>
+
+
+                    <button
+                        type="submit"
+                        class="place-order-btn"
+                    >
+                        Place Order →
+                    </button>
+
+                </form>
+
+            </div>
+
+
+            <!-- Order Summary -->
+            <div class="order-summary">
+
+                <h2>Order Summary</h2>
+
+                <div class="summary-row">
+
+                    <span>Subtotal</span>
+
+                    <span id="checkoutSubtotal">
+                        ₹0
+                    </span>
+
+                </div>
+
+
+                <div class="summary-row">
+
+                    <span>Delivery</span>
+
+                    <span class="free">
+                        FREE
+                    </span>
+
+                </div>
+
+
+                <div class="summary-row">
+
+                    <span>Discount</span>
+
+                    <span id="checkoutDiscount">
+                        ₹0
+                    </span>
+
+                </div>
+
+
+                <hr>
+
+
+                <div class="summary-total">
+
+                    <span>Total</span>
+
+                    <span id="checkoutTotal">
+                        ₹0
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <script src="checkout.js"></script>
+
+</body>
+
+</html>

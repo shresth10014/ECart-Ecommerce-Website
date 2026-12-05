@@ -1,0 +1,287 @@
+/* =========================
+   GENERAL
+========================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fc;
+    color: #111827;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    background: #1f2937;
+    min-height: 75px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 70px;
+}
+
+.logo {
+    color: #fac915;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #fac915;
+}
+
+
+/* =========================
+   CHECKOUT HEADER
+========================= */
+
+.checkout-header {
+    text-align: center;
+    padding: 55px 20px 35px;
+}
+
+.checkout-header h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.checkout-header p {
+    font-size: 20px;
+    color: #64748b;
+}
+
+
+/* =========================
+   CHECKOUT SECTION
+========================= */
+
+.checkout-section {
+    padding: 20px 7% 70px;
+}
+
+.checkout-container {
+    max-width: 1100px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1.4fr 0.9fr;
+    gap: 30px;
+}
+
+
+/* =========================
+   CUSTOMER DETAILS
+========================= */
+
+.customer-details,
+.order-summary {
+    background: white;
+    border-radius: 20px;
+    padding: 35px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.customer-details h2,
+.order-summary h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+
+/* =========================
+   FORM
+========================= */
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+form label {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+form input,
+form textarea {
+    width: 100%;
+
+    padding: 14px 16px;
+    margin-bottom: 20px;
+
+    border: 1px solid #dbe3ef;
+    border-radius: 10px;
+
+    font-size: 16px;
+    outline: none;
+}
+
+form input:focus,
+form textarea:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+
+/* =========================
+   PAYMENT
+========================= */
+
+.payment-options {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    margin-bottom: 25px;
+}
+
+.payment-options label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 14px;
+
+    border: 1px solid #dbe3ef;
+    border-radius: 10px;
+
+    cursor: pointer;
+}
+
+.payment-options label:hover {
+    background: #f8fafc;
+}
+
+.payment-options input {
+    width: auto;
+    margin: 0;
+}
+
+
+/* =========================
+   ORDER SUMMARY
+========================= */
+
+.order-summary {
+    height: fit-content;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+
+    font-size: 18px;
+    margin-bottom: 22px;
+}
+
+.free {
+    color: green;
+    font-weight: bold;
+}
+
+.order-summary hr {
+    border: none;
+    border-top: 1px solid #ddd;
+
+    margin: 25px 0;
+}
+
+.summary-total {
+    display: flex;
+    justify-content: space-between;
+
+    font-size: 25px;
+    font-weight: bold;
+}
+
+
+/* =========================
+   PLACE ORDER
+========================= */
+
+.place-order-btn {
+    width: 100%;
+
+    background: #fac915;
+    color: #111;
+
+    border: none;
+    border-radius: 12px;
+
+    padding: 16px;
+
+    font-size: 19px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    margin-top: 10px;
+
+    transition: 0.3s;
+}
+
+.place-order-btn:hover {
+    transform: translateY(-2px);
+    background: #f5bd00;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 800px) {
+
+    .navbar {
+        padding: 0 25px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 16px;
+    }
+
+    .checkout-header h1 {
+        font-size: 38px;
+    }
+
+    .checkout-container {
+        grid-template-columns: 1fr;
+    }
+
+}

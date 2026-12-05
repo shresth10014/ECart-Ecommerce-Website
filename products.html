@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase - Products</title>
+
+    <link rel="stylesheet" href="products.css">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+<nav class="navbar">
+
+    <div class="logo">
+        ShopEase
+    </div>
+
+    <ul class="nav-links">
+
+        <li>
+            <a href="index.html">
+                Home
+            </a>
+        </li>
+
+        <li>
+            <a href="products.html" class="active">
+                Products
+            </a>
+        </li>
+
+        <li>
+            <a href="cart.html">
+                🛒 Cart <span id="cartCount">0</span>
+            </a>
+        </li>
+
+        <li>
+            <a href="orders.html">
+              📦 My Orders
+            </a>
+       </li>
+
+
+        <li>
+            <a href="#">
+                About
+            </a>
+        </li>
+
+    </ul>
+
+</nav>
+    <!-- Header -->
+
+    <section class="products-header">
+
+        <h1>Our Products</h1>
+
+        <p>
+            Find your favourite products at the best prices.
+        </p>
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search Products..."
+        >
+
+        <div class="categories">
+
+            <button class="category-btn active">
+                All
+            </button>
+
+            <button class="category-btn">
+                Electronics
+            </button>
+
+            <button class="category-btn">
+                Fashion
+            </button>
+
+            <button class="category-btn">
+                Accessories
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Products -->
+
+    <section>
+
+        <div
+            class="products-container"
+            id="productsContainer"
+        >
+
+        </div>
+
+    </section>
+
+    <script src="products.js"></script>
+
+</body>
+
+</html>
